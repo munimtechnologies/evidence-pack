@@ -1,0 +1,26 @@
+{
+ "review_id": "r2-colchicine",
+ "question": "Colchicine versus placebo or usual care for the prevention of recurrent stroke (randomized trials, including coronary-disease trials that report stroke).",
+ "arms": {
+  "intervention": "colchicine",
+  "control": "placebo or usual care"
+ },
+ "outcome": "Stroke during follow-up (recurrent or new stroke as the trial reports it; any stroke if reported, otherwise ischaemic stroke; say which in the source note), over the trial's full reported follow-up. events = patients with a stroke; n_analysed = patients in the arm used as the denominator for that count.",
+ "fields_per_arm": {
+  "n_randomized": "patients randomized to the arm (count)",
+  "events": "patients with stroke (count), as defined above",
+  "n_analysed": "denominator for the stroke count (count)"
+ },
+ "fields_per_trial": {
+  "country": "country where patients were enrolled; if several, write 'multinational'",
+  "n_total": "total patients randomized in the trial (count)",
+  "followup_months": "median (or mean) follow-up in months"
+ },
+ "trials": [
+  {"trial_id": "LODOCO", "citation": "Nidorf SM, Eikelboom JW, Budgeon CA, Thompson PL. Low-dose colchicine for secondary prevention of cardiovascular disease. J Am Coll Cardiol 2013;61:404-410.", "doi": "10.1016/j.jacc.2012.10.027", "pmid": "23265346"},
+  {"trial_id": "COPS", "citation": "Tong DC, Quinn S, Nasis A, et al. Colchicine in patients with acute coronary syndrome: the Australian COPS randomized clinical trial. Circulation 2020;142:1890-1900.", "doi": "10.1161/CIRCULATIONAHA.120.050771", "pmid": "32862667"},
+  {"trial_id": "LODOCO2", "citation": "Nidorf SM, Fiolet ATL, Mosterd A, et al. Colchicine in patients with chronic coronary disease. N Engl J Med 2020;383:1838-1847.", "doi": "10.1056/NEJMoa2021372", "pmid": "32865380"},
+  {"trial_id": "CHANCE-3", "citation": "Li J, Meng X, Shi F-D, et al. Colchicine in patients with acute ischaemic stroke or transient ischaemic attack (CHANCE-3): multicentre, double blind, randomised, placebo controlled trial. BMJ 2024;385:e079061.", "doi": "10.1136/bmj-2023-079061", "pmid": "38925803"},
+  {"trial_id": "CONVINCE", "citation": "Kelly P, Lemmens R, Weimar C, et al. Long-term colchicine for the prevention of vascular recurrent events in non-cardioembolic stroke (CONVINCE): a randomised controlled trial. Lancet 2024;404:125-133.", "doi": "10.1016/S0140-6736(24)00968-1", "pmid": "38857611"}
+ ]
+}

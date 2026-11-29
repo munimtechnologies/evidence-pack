@@ -1,0 +1,35 @@
+{
+ "review_id": "r1-lva",
+ "question": "Low-voltage-area (LVA) guided ablation versus a non-LVA-guided comparator for persistent atrial fibrillation (randomized trials).",
+ "arms": {
+  "intervention": "the LVA-guided ablation arm (for example PVI plus LVA ablation, or an LVA-guided strategy)",
+  "control": "the comparator arm without LVA-guided ablation (for example PVI alone, or PVI plus linear/CFE/stepwise ablation)"
+ },
+ "outcome": "Recurrence of atrial fibrillation or atrial tachyarrhythmia (AF/AT) after the blanking period, at the trial's primary (fixed) follow-up time point, using the trial's own primary rhythm endpoint. events = patients with recurrence; n_analysed = patients analysed for that endpoint in the arm.",
+ "fields_per_arm": {
+  "n_randomized": "patients randomized to the arm (count)",
+  "events": "patients with AF/AT recurrence (count), as defined above",
+  "n_analysed": "patients analysed for the recurrence endpoint (count)",
+  "age_mean": "mean age in years, if the trial reports a mean",
+  "age_median": "median age in years, if the trial reports a median",
+  "male_n": "number of men (count)",
+  "male_pct": "percentage of men",
+  "lvef_mean": "mean left ventricular ejection fraction, %",
+  "lad_mean": "mean left atrial diameter, mm",
+  "cha2ds2vasc_mean": "mean CHA2DS2-VASc score"
+ },
+ "fields_per_trial": {
+  "country": "country where patients were enrolled; if several, write 'multinational'",
+  "followup_months": "follow-up time for the primary rhythm endpoint, in months"
+ },
+ "trials": [
+  {"trial_id": "SUPPRESS-AF", "citation": "Masuda M, Sunaga A, Tanaka N, et al. Low-voltage-area ablation for persistent atrial fibrillation: a randomized controlled trial. Nature Medicine 2025;31:1661-1667.", "doi": "10.1038/s41591-025-03674-y", "pmid": "40307511"},
+  {"trial_id": "SCAR-AF", "citation": "Lepillier A, Pineau J, Otmani A, et al. Pulmonary vein isolation and low-voltage area ablation in sinus rhythm for persistent atrial fibrillation (SCAR-AF). Heart Rhythm 2025;22:e858-e865.", "doi": "10.1016/j.hrthm.2025.05.064", "pmid": "40466842"},
+  {"trial_id": "STABLE-SR", "citation": "Yang B, Jiang C, Lin Y, et al. STABLE-SR (Electrophysiological Substrate Ablation in the Left Atrium During Sinus Rhythm) for the treatment of nonparoxysmal atrial fibrillation: a prospective, multicenter randomized clinical trial. Circ Arrhythm Electrophysiol 2017;10:e005405.", "doi": "10.1161/CIRCEP.117.005405", "pmid": "29141843"},
+  {"trial_id": "STABLE-SR-II", "citation": "Yang G, Zheng L, Jiang C, et al. Circumferential pulmonary vein isolation plus low-voltage area modification in persistent atrial fibrillation (STABLE-SR-II). JACC Clin Electrophysiol 2022;8:882-891.", "doi": "10.1016/j.jacep.2022.03.012", "pmid": "35863814"},
+  {"trial_id": "ERASE-AF", "citation": "Huo Y, Gaspar T, Schonbauer R, et al. Low-voltage myocardium-guided ablation trial of persistent atrial fibrillation. NEJM Evidence 2022;1:EVIDoa2200141.", "doi": "10.1056/EVIDoa2200141", "pmid": "38319851"},
+  {"trial_id": "KAISER-2023", "citation": "Kaiser B, Huber C, Pirozzolo G, Maier P, Bekeredjian R, Theis C. Persistent atrial fibrillation without the evidence of low-voltage areas: a prospective randomized trial. J Interv Card Electrophysiol 2023;67:83-90.", "doi": "10.1007/s10840-023-01564-2", "pmid": "37227535"},
+  {"trial_id": "IDEAL-AF", "citation": "Paul Nordin A, Charitakis E, Carnlof C, et al. Low-voltage ablation in persistent atrial fibrillation: the IDEAL-AF randomized clinical trial. JAMA 2026.", "doi": "10.1001/jama.2026.17274", "pmid": "42669133"},
+  {"trial_id": "HWANG-2021", "citation": "Hwang J, Park H-S, Han S, et al. Ablation of persistent atrial fibrillation based on high density voltage mapping and complex fractionated atrial electrograms: a randomized controlled trial. Medicine (Baltimore) 2021;100:e26702.", "doi": "10.1097/MD.0000000000026702", "pmid": "34397805"}
+ ]
+}
