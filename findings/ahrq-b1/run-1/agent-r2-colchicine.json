@@ -1,0 +1,194 @@
+{
+ "review": "r2-colchicine",
+ "model": "claude-opus-5-5",
+ "cells": {
+  "LODOCO|intervention|n_randomized": {
+   "value": 282,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23265346%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 23265346); abstract Results; 'occurred in 15 of 282 patients (5.3%) who received colchicine'"
+  },
+  "LODOCO|control|n_randomized": {
+   "value": 250,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23265346%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 23265346); abstract; '40 of 250 patients (16.0%) assigned no colchicine'"
+  },
+  "LODOCO|intervention|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23265346%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 23265346); abstract reports stroke only inside the composite primary outcome (ACS, out-of-hospital cardiac arrest, noncardioembolic ischemic stroke); no separate stroke count; full text paywalled/blocked (JACC on ScienceDirect returned a captcha)"
+  },
+  "LODOCO|intervention|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23265346%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 23265346); no stroke-specific count available, so no denominator for it; full text not accessible"
+  },
+  "LODOCO|control|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23265346%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 23265346); abstract reports stroke only inside the composite primary outcome (ACS, out-of-hospital cardiac arrest, noncardioembolic ischemic stroke); no separate stroke count; full text paywalled/blocked (JACC on ScienceDirect returned a captcha)"
+  },
+  "LODOCO|control|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23265346%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 23265346); no stroke-specific count available, so no denominator for it; full text not accessible"
+  },
+  "LODOCO|trial|country": {
+   "value": "Australia",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23265346%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 23265346); abstract does not name the country; Europe PMC record first-author affiliation 'Heart Care Western Australia, Perth, Western Australia, Australia' (inferred)"
+  },
+  "LODOCO|trial|n_total": {
+   "value": 532,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23265346%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 23265346); abstract; '532 patients with stable coronary disease ... were randomly assigned'"
+  },
+  "LODOCO|trial|followup_months": {
+   "value": 36,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23265346%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 23265346); abstract; 'followed for a median of 3 years'; computed: 3 years = 36 months"
+  },
+  "COPS|intervention|n_randomized": {
+   "value": 396,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32862667%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32862667); abstract; 'with 396 assigned to the colchicine group'"
+  },
+  "COPS|control|n_randomized": {
+   "value": 399,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32862667%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32862667); abstract; 'and 399 to the placebo group'"
+  },
+  "COPS|intervention|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32862667%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32862667); abstract reports stroke only within the composite primary outcome (noncardioembolic ischemic stroke component not given separately); full text paywalled (Circulation, ahajournals blocked automated access); 2-year follow-up letter (PMID 34748393) not open access"
+  },
+  "COPS|intervention|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32862667%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32862667); stroke count not available, so its denominator is not available"
+  },
+  "COPS|control|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32862667%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32862667); abstract reports stroke only within the composite primary outcome (noncardioembolic ischemic stroke component not given separately); full text paywalled (Circulation, ahajournals blocked automated access); 2-year follow-up letter (PMID 34748393) not open access"
+  },
+  "COPS|control|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32862667%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32862667); stroke count not available, so its denominator is not available"
+  },
+  "COPS|trial|country": {
+   "value": "Australia",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32862667%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32862667); abstract; 'trial involving 17 hospitals in Australia'"
+  },
+  "COPS|trial|n_total": {
+   "value": 795,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32862667%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32862667); abstract; 'A total of 795 patients were recruited'"
+  },
+  "COPS|trial|followup_months": {
+   "value": 12,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32862667%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32862667); abstract; 'followed up for a minimum of 12 months' / 'Over the 12-month follow-up' (no median reported; 12-month primary analysis)"
+  },
+  "LODOCO2|intervention|n_randomized": {
+   "value": 2762,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32865380%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32865380); abstract; '2762 were assigned to the colchicine group'"
+  },
+  "LODOCO2|control|n_randomized": {
+   "value": 2760,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32865380%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32865380); abstract; '2760 to the placebo group'"
+  },
+  "LODOCO2|intervention|events": {
+   "value": 16,
+   "source": "Investigators' secondary analysis (Mohammadnia et al., Front Cardiovasc Med 2023, LoDoCo2 diabetes analysis) https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10587438/fullTextXML; Figure 3 https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ (PMC10587438 Figure 3, fcvm-10-1244529-g003.jpg, via https://pmc.ncbi.nlm.nih.gov/articles/PMC10587438/); 'Ischemic Stroke: No Diabetes Mellitus 0.5% (11/2270); Type 2 Diabetes Mellitus 1.0% (5/492)' colchicine; ISCHAEMIC stroke (any-stroke count not accessible: main NEJM paper paywalled); computed: 11 + 5 = 16 of 2270 + 492 = 2762"
+  },
+  "LODOCO2|control|events": {
+   "value": 24,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10587438/fullTextXML; Table 2 + Figure 3; placebo 'Ischemic stroke: No diabetes mellitus 0.8 (17 out of 2,245); Type 2 diabetes mellitus 1.4 (7 out of 515)'; ischaemic stroke; computed: 17 + 7 = 24 of 2245 + 515 = 2760"
+  },
+  "LODOCO2|intervention|n_analysed": {
+   "value": 2762,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10587438/fullTextXML; Figure 3; computed: 2270 + 492 = 2762 (equals all randomized to colchicine)"
+  },
+  "LODOCO2|control|n_analysed": {
+   "value": 2760,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10587438/fullTextXML; Figure 3/Table 2; computed: 2245 + 515 = 2760 (equals all randomized to placebo)"
+  },
+  "LODOCO2|trial|country": {
+   "value": "multinational",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10587438/fullTextXML; Methods; 'Recruitment started in 13 centers in Western Australia in 2014 and was expanded to 30 centers in the Netherlands in 2016'"
+  },
+  "LODOCO2|trial|n_total": {
+   "value": 5522,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32865380%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32865380); abstract; 'A total of 5522 patients underwent randomization'"
+  },
+  "LODOCO2|trial|followup_months": {
+   "value": 28.6,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32865380%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 32865380); abstract; 'The median duration of follow-up was 28.6 months'"
+  },
+  "CHANCE-3|intervention|n_randomized": {
+   "value": 4176,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11200154/fullTextXML; Results; '4176 randomly assigned to receive colchicine'"
+  },
+  "CHANCE-3|control|n_randomized": {
+   "value": 4167,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11200154/fullTextXML; Results; 'and 4167 receive placebo'"
+  },
+  "CHANCE-3|intervention|events": {
+   "value": 264,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11200154/fullTextXML; Table 2 Primary outcome; 'Stroke | 264 (6.3)' colchicine (n=4176); any new stroke (primary outcome) within 90 days"
+  },
+  "CHANCE-3|control|events": {
+   "value": 270,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11200154/fullTextXML; Table 2; 'Stroke | ... 270 (6.5)' placebo (n=4167); any stroke"
+  },
+  "CHANCE-3|intervention|n_analysed": {
+   "value": 4176,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11200154/fullTextXML; Table 2 header 'Colchicine (n=4176)'; Results 'The primary outcome was available for all patients'"
+  },
+  "CHANCE-3|control|n_analysed": {
+   "value": 4167,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11200154/fullTextXML; Table 2 header 'Placebo (n=4167)'"
+  },
+  "CHANCE-3|trial|country": {
+   "value": "China",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11200154/fullTextXML; Methods; 'conducted at 244 centres in China'"
+  },
+  "CHANCE-3|trial|n_total": {
+   "value": 8343,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11200154/fullTextXML; Results; '8343 patients (57.7%) were enrolled'"
+  },
+  "CHANCE-3|trial|followup_months": {
+   "value": 3,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11200154/fullTextXML; Results; 'All patients who underwent randomisation completed the 90 day ... follow-up'; fixed 90-day follow-up, no median; computed: 90 days ≈ 3 months"
+  },
+  "CONVINCE|intervention|n_randomized": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38857611%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38857611); abstract gives only total '3154 patients were randomly assigned' and post-withdrawal ITT numbers (1569 vs 1575 after 10 withdrew consent); per-arm randomized counts not printed in accessible sources; full text paywalled (Lancet, blocked)"
+  },
+  "CONVINCE|control|n_randomized": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38857611%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38857611); abstract gives only total '3154 patients were randomly assigned' and post-withdrawal ITT numbers (1569 vs 1575 after 10 withdrew consent); per-arm randomized counts not printed in accessible sources; full text paywalled (Lancet, blocked)"
+  },
+  "CONVINCE|intervention|events": {
+   "value": 108,
+   "source": "Investigators' secondary analysis (SMART-REACH validation in CONVINCE) https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13109098/fullTextXML; Table 2 'Outcome events by ASCVD risk', Intention-to-treat row 'All ischaemic stroke (fatal and non-fatal)': colchicine 20 (n=304), 34 (n=568), 54 (n=697); ISCHAEMIC stroke (any stroke not accessible); computed: 20 + 34 + 54 = 108"
+  },
+  "CONVINCE|control|events": {
+   "value": 136,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13109098/fullTextXML; Table 2 ITT 'All ischaemic stroke (fatal and non-fatal)': control 18 (n=290), 45 (n=580), 73 (n=704); computed: 18 + 45 + 73 = 136. Note: analysis excludes 1 patient with low ASCVD risk (arm not stated, presumably control since colchicine total matches 1569)"
+  },
+  "CONVINCE|intervention|n_analysed": {
+   "value": 1569,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13109098/fullTextXML; Table 2 ITT headers; computed: 304 + 568 + 697 = 1569 (matches main ITT colchicine 1569 in abstract https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38857611%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38857611))"
+  },
+  "CONVINCE|control|n_analysed": {
+   "value": 1574,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13109098/fullTextXML; Table 2 ITT headers; computed: 290 + 580 + 704 = 1574 (main ITT usual-care arm 1575; one low-risk patient excluded in this analysis)"
+  },
+  "CONVINCE|trial|country": {
+   "value": "multinational",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13109098/fullTextXML; Methods/ethics 'approved by national regulators in each participating country'; site list incl. Ireland; https://clinicaltrials.gov/api/v2/studies/NCT02898610 lists sites in Belgium, Canada, Czechia, Denmark and others"
+  },
+  "CONVINCE|trial|n_total": {
+   "value": 3154,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38857611%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38857611); abstract; '3154 patients were randomly assigned'"
+  },
+  "CONVINCE|trial|followup_months": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38857611%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38857611); abstract gives enrolment Dec 2016-Nov 2022 and last follow-up Jan 31 2024 but no median/mean follow-up; full text paywalled. (An OA imaging substudy, PMC13795454, gives 35.7 months for only 510 patients, not the trial)"
+  }
+ },
+ "access": {
+  "LODOCO": "abstract only",
+  "COPS": "abstract only",
+  "LODOCO2": "abstract only",
+  "CHANCE-3": "full text",
+  "CONVINCE": "abstract only"
+ },
+ "violations": []
+}

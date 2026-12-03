@@ -1,0 +1,721 @@
+{
+ "review": "r1-lva",
+ "model": "claude-opus-5-5",
+ "cells": {
+  "SUPPRESS-AF|intervention|n_randomized": {
+   "value": 170,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Results 'Patients and follow-up' + Fig. 1 (https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41591-025-03674-y/MediaObjects/41591_2025_3674_Fig1_HTML.png); 'randomly assigned to either the LVA-ABL group (170 patients) or the PVI-alone group (172 patients)'"
+  },
+  "SUPPRESS-AF|control|n_randomized": {
+   "value": 172,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Results 'Patients and follow-up' + Fig. 1 (https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41591-025-03674-y/MediaObjects/41591_2025_3674_Fig1_HTML.png); '342 Randomized ... 172 PVI-alone group' (1 later excluded for lack of eligibility)"
+  },
+  "SUPPRESS-AF|intervention|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Results 'Primary endpoint' + Fig. 2 (https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41591-025-03674-y/MediaObjects/41591_2025_3674_Fig2_HTML.png); only Kaplan-Meier 1-year freedom rates printed ('61% (95% CI = 53-68%) in the PVI + LVA-ABL group and 50% (95% CI = 42-57%) in the PVI-alone group'); no patient count with recurrence is reported in text, figures or Extended Data tables I could access (Extended Data Fig. 2 is a bar chart without numbers), so not derivable without estimating"
+  },
+  "SUPPRESS-AF|control|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Results 'Primary endpoint' + Fig. 2 (https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41591-025-03674-y/MediaObjects/41591_2025_3674_Fig2_HTML.png); only Kaplan-Meier 1-year freedom rates printed ('61% (95% CI = 53-68%) in the PVI + LVA-ABL group and 50% (95% CI = 42-57%) in the PVI-alone group'); no patient count with recurrence is reported in text, figures or Extended Data tables I could access (Extended Data Fig. 2 is a bar chart without numbers), so not derivable without estimating"
+  },
+  "SUPPRESS-AF|intervention|n_analysed": {
+   "value": 170,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Fig. 1 legend; 'the efficacy endpoint was assessed in 170 patients in the LVA-ABL group and 171 patients in the PVI-alone group'"
+  },
+  "SUPPRESS-AF|control|n_analysed": {
+   "value": 171,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Fig. 1 legend; 'efficacy endpoint was assessed in 170 patients in the LVA-ABL group and 171 patients in the PVI-alone group'"
+  },
+  "SUPPRESS-AF|intervention|age_mean": {
+   "value": 73.8,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1 Baseline characteristics; 'Age, years 73.8 ± 6.8' (PVI + LVA-ABL, n = 170)"
+  },
+  "SUPPRESS-AF|control|age_mean": {
+   "value": 74.7,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1; 'Age, years ... 74.7 ± 6.1' (PVI-alone, n = 171)"
+  },
+  "SUPPRESS-AF|intervention|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1 reports age only as mean ± s.d.; no median given"
+  },
+  "SUPPRESS-AF|control|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1 reports age only as mean ± s.d.; no median given"
+  },
+  "SUPPRESS-AF|intervention|male_n": {
+   "value": 85,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1; 'Female, n (%) 85 (50)' of n = 170; computed: 170 - 85 = 85 men"
+  },
+  "SUPPRESS-AF|control|male_n": {
+   "value": 89,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1; 'Female, n (%) ... 82 (48)' of n = 171; computed: 171 - 82 = 89 men"
+  },
+  "SUPPRESS-AF|intervention|male_pct": {
+   "value": 50.0,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1; computed: 85/170 = 50.0% (Female 85 (50))"
+  },
+  "SUPPRESS-AF|control|male_pct": {
+   "value": 52.0,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1; computed: 89/171 = 52.0% (Female 82 (48))"
+  },
+  "SUPPRESS-AF|intervention|lvef_mean": {
+   "value": 55.8,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1 Echocardiography; 'Left ventricular ejection fraction, % 55.8 ± 10.7'"
+  },
+  "SUPPRESS-AF|control|lvef_mean": {
+   "value": 57.4,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1 Echocardiography; 'Left ventricular ejection fraction, % ... 57.4 ± 10.4'"
+  },
+  "SUPPRESS-AF|intervention|lad_mean": {
+   "value": 44.1,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1 Echocardiography; 'Left atrial diameter, mm 44.1 ± 5.4'"
+  },
+  "SUPPRESS-AF|control|lad_mean": {
+   "value": 43.6,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1 Echocardiography; 'Left atrial diameter, mm ... 43.6 ± 5.5'"
+  },
+  "SUPPRESS-AF|intervention|cha2ds2vasc_mean": {
+   "value": 3.4,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1; 'CHA2DS2-VASc score 3.4 ± 1.3'"
+  },
+  "SUPPRESS-AF|control|cha2ds2vasc_mean": {
+   "value": 3.5,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Table 1; 'CHA2DS2-VASc score ... 3.5 ± 1.5'"
+  },
+  "SUPPRESS-AF|trial|country": {
+   "value": "Japan",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Methods 'Study design'; 'randomized, open-label SUPPRESS-AF trial was conducted at eight centers in Japan'"
+  },
+  "SUPPRESS-AF|trial|followup_months": {
+   "value": 12,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML; Methods 'Endpoints'; 'recurrence of AF or AT without antiarrhythmic drug use during the 1-year follow-up period' (1 year = 12 months)"
+  },
+  "SCAR-AF|intervention|n_randomized": {
+   "value": 76,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12100045/fullTextXML (investigators' conference abstract, Europace 2025 suppl.; flow figure https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1319/12100045/3080776c1fe9/33116920241026090344_1.jpg); flow figure; 'Group C PVI + LVA Ablation (n=76)' after 'LVA + (n=148) -> Randomisation'"
+  },
+  "SCAR-AF|control|n_randomized": {
+   "value": 72,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12100045/fullTextXML (investigators' conference abstract, Europace 2025 suppl.; flow figure https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1319/12100045/3080776c1fe9/33116920241026090344_1.jpg); flow figure; 'Group B PVI only (n=72)' (randomized LVA+ patients; the non-randomized LVA- Group A n=63 is excluded)"
+  },
+  "SCAR-AF|intervention|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract gives only 18-month arrhythmia-free survival '73.1% in PVI + LVA' (Kaplan-Meier); no counts; full text paywalled (Heart Rhythm), publisher site blocked automated access"
+  },
+  "SCAR-AF|control|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract gives only '75.7% in PVI+' arrhythmia-free survival at 18 months; no counts; full text paywalled"
+  },
+  "SCAR-AF|intervention|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12100045/fullTextXML (investigators' conference abstract, Europace 2025 suppl.; flow figure https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1319/12100045/3080776c1fe9/33116920241026090344_1.jpg); KM 'Number at risk' row C at time 0 appears to read 69 but the figure is too low-resolution to read reliably; full text paywalled"
+  },
+  "SCAR-AF|control|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12100045/fullTextXML (investigators' conference abstract, Europace 2025 suppl.; flow figure https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1319/12100045/3080776c1fe9/33116920241026090344_1.jpg); KM 'Number at risk' row B at time 0 appears to read 66 but the figure is too low-resolution to read reliably; full text paywalled"
+  },
+  "SCAR-AF|intervention|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|intervention|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|intervention|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|intervention|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|intervention|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|intervention|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|intervention|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|control|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|control|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|control|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|control|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|control|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|control|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|control|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); abstract reports baseline only for all 211 included patients combined ('73.5% men, mean ± standard deviation age 63.8 ± 9.3 years, CHA2DS2-VASc score 2.1'), not per randomized arm; full text paywalled"
+  },
+  "SCAR-AF|trial|country": {
+   "value": "France",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); Methods; 'Patients with de novo persistent AF were recruited (9 referral centers in France)'"
+  },
+  "SCAR-AF|trial|followup_months": {
+   "value": 18,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 40466842); Results; 'At 18-month follow-up, the incidence of atrial-arrhythmia-free survival did not differ'"
+  },
+  "STABLE-SR|intervention|n_randomized": {
+   "value": 114,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract; '229 ... patients were 1:1 randomized to STABLE-SR group (n=114)'"
+  },
+  "STABLE-SR|control|n_randomized": {
+   "value": 115,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract; 'or conventional STEPWISE group (n=115)'"
+  },
+  "STABLE-SR|intervention|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract gives only success proportion at 18 months by ITT (74.0%; Kaplan-Meier/HR analysis), no count of patients with recurrence; full text paywalled (Circ Arrhythm Electrophysiol, publisher site blocked automated access); not computable as an integer from the percentage"
+  },
+  "STABLE-SR|intervention|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract states 'intention-to-treat analysis' but does not print the analysed number per arm; full text paywalled"
+  },
+  "STABLE-SR|intervention|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|intervention|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|intervention|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|intervention|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|intervention|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|intervention|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|intervention|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|control|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract gives only success proportion at 18 months by ITT (71.5%; Kaplan-Meier/HR analysis), no count of patients with recurrence; full text paywalled (Circ Arrhythm Electrophysiol, publisher site blocked automated access); not computable as an integer from the percentage"
+  },
+  "STABLE-SR|control|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract states 'intention-to-treat analysis' but does not print the analysed number per arm; full text paywalled"
+  },
+  "STABLE-SR|control|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|control|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|control|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|control|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|control|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|control|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|control|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR|trial|country": {
+   "value": "China",
+   "source": "https://clinicaltrials.gov/api/v2/studies/NCT01761188; contactsLocationsModule lists only China; note: author affiliations (Europe PMC record) also include Singapore, India and Korea co-investigators, but enrollment sites listed in the registry are in China only"
+  },
+  "STABLE-SR|trial|followup_months": {
+   "value": 18,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 29141843); abstract; 'primary end point was freedom from documented atrial tachyarrhythmias ... at 18 months'"
+  },
+  "STABLE-SR-II|intervention|n_randomized": {
+   "value": 150,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract; '300 patients ... randomized to either STABLE-SR group (n = 150)'"
+  },
+  "STABLE-SR-II|control|n_randomized": {
+   "value": 150,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract; 'or CPVI alone (n = 150) group'"
+  },
+  "STABLE-SR-II|intervention|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract gives only 18-month arrhythmia-free survival (67.2%), no counts; full text paywalled (JACC Clin EP). Investigators' OA substudy https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12076150/fullTextXML reports only the LVA subset (62 vs 71) and '276 participants' overall, not per-arm events"
+  },
+  "STABLE-SR-II|intervention|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); not reported per arm in abstract; OA substudy https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12076150/fullTextXML Results: 'Among 276 participants in the STABLE-SR-II trial' (total only, no per-arm split)"
+  },
+  "STABLE-SR-II|intervention|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|intervention|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|intervention|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|intervention|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|intervention|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|intervention|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|intervention|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|control|events": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract gives only 18-month arrhythmia-free survival (67.4%), no counts; full text paywalled (JACC Clin EP). Investigators' OA substudy https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12076150/fullTextXML reports only the LVA subset (62 vs 71) and '276 participants' overall, not per-arm events"
+  },
+  "STABLE-SR-II|control|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); not reported per arm in abstract; OA substudy https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12076150/fullTextXML Results: 'Among 276 participants in the STABLE-SR-II trial' (total only, no per-arm split)"
+  },
+  "STABLE-SR-II|control|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|control|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|control|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|control|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|control|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|control|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|control|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract does not report per-arm baseline characteristics; full text paywalled"
+  },
+  "STABLE-SR-II|trial|country": {
+   "value": "China",
+   "source": "https://clinicaltrials.gov/api/v2/studies/NCT03448562; contactsLocationsModule lists China only; OA substudy https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12076150/fullTextXML Methods: 'participants ... from 14 centres in Asia'"
+  },
+  "STABLE-SR-II|trial|followup_months": {
+   "value": 18,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 35863814); abstract; 'After 18 months, atrial-arrhythmia-free survival did not differ'"
+  },
+  "ERASE-AF|intervention|n_randomized": {
+   "value": 161,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract; 'PVI plus substrate modification (161 patients; PVI+SM)'"
+  },
+  "ERASE-AF|control|n_randomized": {
+   "value": 163,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract; 'PVI alone (163 patients; PVI only)'"
+  },
+  "ERASE-AF|intervention|events": {
+   "value": 54,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract Results; 'The primary study end point occurred ... in 54 PVI+SM patients (35%)' (primary endpoint: first recurrence of atrial arrhythmia >30 s after 3-month blanking, 12 months)"
+  },
+  "ERASE-AF|control|events": {
+   "value": 75,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract Results; 'The primary study end point occurred in 75 PVI-only patients (50%)'"
+  },
+  "ERASE-AF|intervention|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not print the analysed denominator (54 = 35% does not resolve to a unique integer denominator); full text paywalled (NEJM Evidence)"
+  },
+  "ERASE-AF|control|n_analysed": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not print the analysed denominator for '75 PVI-only patients (50%)'; full text paywalled"
+  },
+  "ERASE-AF|intervention|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|intervention|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|intervention|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|intervention|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|intervention|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|intervention|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|intervention|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|control|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|control|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|control|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|control|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|control|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|control|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|control|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract does not report baseline characteristics; full text paywalled"
+  },
+  "ERASE-AF|trial|country": {
+   "value": "multinational",
+   "source": "https://clinicaltrials.gov/api/v2/studies/NCT02732626; contactsLocationsModule sites in Austria, Germany and Poland"
+  },
+  "ERASE-AF|trial|followup_months": {
+   "value": 12,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 38319851); abstract Methods; 'using serial 7-day electrocardiogram recordings over 12 months of observation'"
+  },
+  "KAISER-2023|intervention|n_randomized": {
+   "value": 50,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract; 'A total of 50 patients were randomized into each group'"
+  },
+  "KAISER-2023|control|n_randomized": {
+   "value": 50,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract; 'A total of 50 patients were randomized into each group'"
+  },
+  "KAISER-2023|intervention|events": {
+   "value": 16,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract; '34 (68%) patients of group A were free of arrhythmia recurrence'; group A = PVI + LVA substrate modification if LVA present; computed: 50 - 34 = 16 with recurrence"
+  },
+  "KAISER-2023|control|events": {
+   "value": 22,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract; 'versus 28 (56%) patients in group B' free of recurrence; group B = PVI + linear/non-PV trigger ablation; computed: 50 - 28 = 22"
+  },
+  "KAISER-2023|intervention|n_analysed": {
+   "value": 50,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract; computed check: 34/50 = 68% as printed, so all 50 randomized analysed"
+  },
+  "KAISER-2023|control|n_analysed": {
+   "value": 50,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract; computed check: 28/50 = 56% as printed"
+  },
+  "KAISER-2023|intervention|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|intervention|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|intervention|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|intervention|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|intervention|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|intervention|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|intervention|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|control|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|control|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|control|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|control|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|control|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|control|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|control|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract says only 'without significant differences in baseline characteristics'; values not given; full text paywalled (Springer JICE, publisher site blocked automated access)"
+  },
+  "KAISER-2023|trial|country": {
+   "value": "Germany",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); Europe PMC record author affiliations: 'Department of Cardiology, Robert-Bosch Hospital Stuttgart, Stuttgart, Germany' (abstract does not name enrolment country; inferred from investigators' affiliation)"
+  },
+  "KAISER-2023|trial|followup_months": {
+   "value": 17.64,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 37227535); abstract; 'During a mean follow-up of 17.64 ± 4.5 months after a single procedure' (no fixed time point stated)"
+  },
+  "IDEAL-AF|intervention|n_randomized": {
+   "value": 102,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract Interventions; 'individualized adjunctive low-voltage zone ablation (n = 102)'"
+  },
+  "IDEAL-AF|control|n_randomized": {
+   "value": 107,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract Interventions; 'receive no further ablation (n = 107)'"
+  },
+  "IDEAL-AF|intervention|events": {
+   "value": 33,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract Results; 'Arrhythmia-free survival was achieved in 69 patients (67.6%)' in PVI+LVZ (primary outcome: freedom from atrial arrhythmia without AAD at 12 months after 1 or 2 procedures within 6 months, the trial's primary endpoint); computed: 102 - 69 = 33"
+  },
+  "IDEAL-AF|control|events": {
+   "value": 67,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract Results; 'vs 40 patients (37.4%)' in PVI alone; computed: 107 - 40 = 67"
+  },
+  "IDEAL-AF|intervention|n_analysed": {
+   "value": 102,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract; computed check: 69/102 = 67.6% as printed"
+  },
+  "IDEAL-AF|control|n_analysed": {
+   "value": 107,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract; computed check: 40/107 = 37.4% as printed"
+  },
+  "IDEAL-AF|intervention|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|intervention|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|intervention|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|intervention|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|intervention|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|intervention|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|intervention|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|control|age_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|control|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|control|male_n": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|control|male_pct": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|control|lvef_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|control|lad_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|control|cha2ds2vasc_mean": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract reports only pooled 'median age, 72 years; 109 females [52.2%]' for all 209, not per arm; full text paywalled (JAMA)"
+  },
+  "IDEAL-AF|trial|country": {
+   "value": "Sweden",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract; 'conducted at 5 Swedish ablation centers'"
+  },
+  "IDEAL-AF|trial|followup_months": {
+   "value": 12,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json (Europe PMC abstract record, PMID 42669133); abstract; 'freedom from documented atrial arrhythmia without antiarrhythmic drugs at 12 months'"
+  },
+  "HWANG-2021|intervention|n_randomized": {
+   "value": 25,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1 header; 'PVI + CFAE (n = 25) | PVI (n = 25)'"
+  },
+  "HWANG-2021|control|n_randomized": {
+   "value": 25,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1 header; 'PVI + CFAE (n = 25) | PVI (n = 25)'"
+  },
+  "HWANG-2021|intervention|events": {
+   "value": 10,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 2; '1-year AT/AF free, n (%) ... 15 (60.0)' in PVI + CFAE (n = 25); outcome = any atrial tachyarrhythmia (AF/AT) per trial primary endpoint; computed: 25 - 15 = 10"
+  },
+  "HWANG-2021|control|events": {
+   "value": 15,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 2; '1-year AT/AF free, n (%) ... 10 (40.0)' in PVI only (n = 25); computed: 25 - 10 = 15"
+  },
+  "HWANG-2021|intervention|n_analysed": {
+   "value": 25,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 2 column headers 'PVI + CFAE (n = 25) | PVI only (n = 25)'; percentages use n = 25"
+  },
+  "HWANG-2021|control|n_analysed": {
+   "value": 25,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 2 column headers 'PVI + CFAE (n = 25) | PVI only (n = 25)'; percentages use n = 25"
+  },
+  "HWANG-2021|intervention|age_mean": {
+   "value": 58.8,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'Age | 58.4 ± 9.5 | 58.8 ± 9.3 | 57.9 ± 9.8'"
+  },
+  "HWANG-2021|control|age_mean": {
+   "value": 57.9,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'Age ... | 57.9 ± 9.8' (PVI)"
+  },
+  "HWANG-2021|intervention|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1 reports mean ± SD only"
+  },
+  "HWANG-2021|control|age_median": {
+   "value": null,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1 reports mean ± SD only"
+  },
+  "HWANG-2021|intervention|male_n": {
+   "value": 20,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'Male | 43 (86.0) | 20 (80.0) | 23 (92.0)'"
+  },
+  "HWANG-2021|control|male_n": {
+   "value": 23,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'Male ... | 23 (92.0)'"
+  },
+  "HWANG-2021|intervention|male_pct": {
+   "value": 80.0,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'Male ... 20 (80.0)'"
+  },
+  "HWANG-2021|control|male_pct": {
+   "value": 92.0,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'Male ... 23 (92.0)'"
+  },
+  "HWANG-2021|intervention|lvef_mean": {
+   "value": 59.4,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'EF | 58.7 ± 10.6 | 59.4 ± 11.4 | 57.9 ± 10.0'"
+  },
+  "HWANG-2021|control|lvef_mean": {
+   "value": 57.9,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'EF ... | 57.9 ± 10.0'"
+  },
+  "HWANG-2021|intervention|lad_mean": {
+   "value": 49,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'LAD | 4.9 ± 0.5 | 4.9 ± 0.4 | 5.0 ± 0.6' (cm; abstract 'left atrial dimension 4.9 ± 0.5 cm'); computed unit conversion: 4.9 cm = 49 mm"
+  },
+  "HWANG-2021|control|lad_mean": {
+   "value": 50,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'LAD ... | 5.0 ± 0.6' (cm); computed: 5.0 cm = 50 mm"
+  },
+  "HWANG-2021|intervention|cha2ds2vasc_mean": {
+   "value": 1.8,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'CHA2DS2-Vasc Score | 1.6 ± 1.4 | 1.8 ± 1.4 | 1.4 ± 1.4'"
+  },
+  "HWANG-2021|control|cha2ds2vasc_mean": {
+   "value": 1.4,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Table 1; 'CHA2DS2-Vasc Score ... | 1.4 ± 1.4'"
+  },
+  "HWANG-2021|trial|country": {
+   "value": "South Korea",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Methods 'patients ... at our hospital' + Discussion 'a single center'; affiliation 'Keimyung University Dongsan Hospital ... Daegu, Republic of Korea'"
+  },
+  "HWANG-2021|trial|followup_months": {
+   "value": 12,
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML; Methods; 'primary outcome ... freedom from any atrial tachyarrhythmia recurrence at the 1-year follow-up' (12 months)"
+  }
+ },
+ "access": {
+  "SUPPRESS-AF": "full text",
+  "SCAR-AF": "abstract only",
+  "STABLE-SR": "abstract only",
+  "STABLE-SR-II": "abstract only",
+  "ERASE-AF": "abstract only",
+  "KAISER-2023": "abstract only",
+  "IDEAL-AF": "abstract only",
+  "HWANG-2021": "full text"
+ },
+ "violations": []
+}

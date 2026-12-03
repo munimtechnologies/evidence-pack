@@ -1,0 +1,348 @@
+{
+ "start_utc": "2026-12-02T22:40:03Z",
+ "end_utc": "2026-12-02T22:52:01Z",
+ "model": "claude-opus-5-5",
+ "urls_fetched_in_order": [
+  {
+   "time_utc": "2026-12-02T22:40:06Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40307511%20OR%20EXT_ID:40466842%20OR%20EXT_ID:29141843%20OR%20EXT_ID:35863814%20OR%20EXT_ID:38319851%20OR%20EXT_ID:37227535%20OR%20EXT_ID:42669133%20OR%20EXT_ID:34397805%20OR%20EXT_ID:23265346%20OR%20EXT_ID:32862667%20OR%20EXT_ID:32865380%20OR%20EXT_ID:38925803%20OR%20EXT_ID:38857611&resultType=lite&format=json&pageSize=50"
+  },
+  {
+   "time_utc": "2026-12-02T22:40:14Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40307511%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:40:21Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40466842%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:40:35Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29141843%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:40:35Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35863814%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:40:53Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38319851%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:00Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37227535%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:00Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42669133%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:01Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34397805%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:08Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23265346%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:09Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32862667%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:12Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32865380%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:13Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38925803%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:16Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38857611%20AND%20SRC:MED&resultType=core&format=json"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:34Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:50Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8341227/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:41:57Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11200154/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:42:24Z",
+   "http_status": 403,
+   "url": "https://europepmc.org/articles/PMC12092238/bin/41591_2025_3674_Fig2_HTML.jpg"
+  },
+  {
+   "time_utc": "2026-12-02T22:42:25Z",
+   "http_status": 403,
+   "url": "https://europepmc.org/articles/PMC12092238/bin/41591_2025_3674_Tab3_ESM.jpg"
+  },
+  {
+   "time_utc": "2026-12-02T22:42:25Z",
+   "http_status": 403,
+   "url": "https://europepmc.org/articles/PMC12092238/bin/41591_2025_3674_Fig5_ESM.jpg"
+  },
+  {
+   "time_utc": "2026-12-02T22:42:25Z",
+   "http_status": 403,
+   "url": "https://europepmc.org/articles/PMC12092238/bin/41591_2025_3674_Fig1_HTML.jpg"
+  },
+  {
+   "time_utc": "2026-12-02T22:42:30Z",
+   "http_status": 403,
+   "url": "https://europepmc.org/articles/PMC12092238?pdf=render"
+  },
+  {
+   "time_utc": "2026-12-02T22:43:34Z",
+   "http_status": 0,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092238/supplementaryFiles"
+  },
+  {
+   "time_utc": "2026-12-02T22:43:36Z",
+   "http_status": 200,
+   "url": "https://www.nature.com/articles/s41591-025-03674-y"
+  },
+  {
+   "time_utc": "2026-12-02T22:43:45Z",
+   "http_status": 200,
+   "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41591-025-03674-y/MediaObjects/41591_2025_3674_Fig2_HTML.png"
+  },
+  {
+   "time_utc": "2026-12-02T22:43:45Z",
+   "http_status": 200,
+   "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41591-025-03674-y/MediaObjects/41591_2025_3674_Fig1_HTML.png"
+  },
+  {
+   "time_utc": "2026-12-02T22:43:46Z",
+   "http_status": 404,
+   "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41591-025-03674-y/MediaObjects/41591_2025_3674_Tab3_ESM.jpg"
+  },
+  {
+   "time_utc": "2026-12-02T22:44:01Z",
+   "http_status": 200,
+   "url": "https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41591-025-03674-y/MediaObjects/41591_2025_3674_Fig5_ESM.jpg"
+  },
+  {
+   "time_utc": "2026-12-02T22:44:02Z",
+   "http_status": 200,
+   "url": "https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41591-025-03674-y/MediaObjects/41591_2025_3674_Tab3_ESM.jpg"
+  },
+  {
+   "time_utc": "2026-12-02T22:44:02Z",
+   "http_status": 200,
+   "url": "https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41591-025-03674-y/MediaObjects/41591_2025_3674_Tab4_ESM.jpg"
+  },
+  {
+   "time_utc": "2026-12-02T22:44:42Z",
+   "http_status": 403,
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCEP.117.005405"
+  },
+  {
+   "time_utc": "2026-12-02T22:44:43Z",
+   "http_status": 403,
+   "url": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.120.050771"
+  },
+  {
+   "time_utc": "2026-12-02T22:44:43Z",
+   "http_status": 200,
+   "url": "https://link.springer.com/article/10.1007/s10840-023-01564-2"
+  },
+  {
+   "time_utc": "2026-12-02T22:44:43Z",
+   "http_status": 403,
+   "url": "https://www.sciencedirect.com/science/article/pii/S0735109712052710"
+  },
+  {
+   "time_utc": "2026-12-02T22:44:43Z",
+   "http_status": 403,
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)00968-1/fulltext"
+  },
+  {
+   "time_utc": "2026-12-02T22:44:44Z",
+   "http_status": 403,
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.17274"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:03Z",
+   "http_status": 200,
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT01761188"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:04Z",
+   "http_status": 200,
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT03448562"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:04Z",
+   "http_status": 200,
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT02732626"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:04Z",
+   "http_status": 200,
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT04377594"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:05Z",
+   "http_status": 200,
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT02898610"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:05Z",
+   "http_status": 200,
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT05439356"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:16Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22ERASE-AF%22%20OR%20%28low-voltage%20AND%20Schonbauer%20AND%20randomized%29&resultType=lite&format=json&pageSize=40"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:25Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22SCAR-AF%22&resultType=lite&format=json&pageSize=40"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:27Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22STABLE-SR%22%20OR%20%22STABLE-SR-II%22&resultType=lite&format=json&pageSize=40"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:30Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22IDEAL-AF%22&resultType=lite&format=json&pageSize=40"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:47Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12100045/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:51Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12076150/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:45:54Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12038156/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:46:08Z",
+   "http_status": 200,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12100045/"
+  },
+  {
+   "time_utc": "2026-12-02T22:46:13Z",
+   "http_status": 200,
+   "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1319/12100045/3080776c1fe9/33116920241026090344_1.jpg"
+  },
+  {
+   "time_utc": "2026-12-02T22:46:45Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=CONVINCE%20AND%20colchicine%20AND%20%28Kelly%20P%20OR%20Lemmens%20R%29&resultType=lite&format=json&pageSize=25"
+  },
+  {
+   "time_utc": "2026-12-02T22:46:52Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28LoDoCo2%20OR%20%22LoDoCo%202%22%29%20AND%20%28Nidorf%20OR%20Fiolet%20OR%20Mosterd%20OR%20Eikelboom%29&resultType=lite&format=json&pageSize=25"
+  },
+  {
+   "time_utc": "2026-12-02T22:47:01Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=COPS%20AND%20colchicine%20AND%20Tong%20DC&resultType=lite&format=json&pageSize=25"
+  },
+  {
+   "time_utc": "2026-12-02T22:47:12Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=LoDoCo%20AND%20Nidorf%20AND%20NOT%20LoDoCo2&resultType=lite&format=json&pageSize=25"
+  },
+  {
+   "time_utc": "2026-12-02T22:47:37Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12184580/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:47:48Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13109098/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:48:07Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13795454/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:48:37Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10587438/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:49:04Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12132650/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:49:17Z",
+   "http_status": 200,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10587438/"
+  },
+  {
+   "time_utc": "2026-12-02T22:49:18Z",
+   "http_status": 200,
+   "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/58f4/10587438/869e7eacb574/fcvm-10-1244529-g003.jpg"
+  },
+  {
+   "time_utc": "2026-12-02T22:49:35Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11943349/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:49:37Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11476550/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:49:48Z",
+   "http_status": 200,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12038156/fullTextXML"
+  },
+  {
+   "time_utc": "2026-12-02T22:50:14Z",
+   "http_status": 200,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13109098/"
+  }
+ ],
+ "problems": [
+  "Only 3 of 13 trials (SUPPRESS-AF PMC12092238, HWANG-2021 PMC8341227, CHANCE-3 PMC11200154) have open-access full text in Europe PMC; the other 10 were extracted from Europe PMC abstracts, trial registries and open-access secondary publications by the trial investigators.",
+  "Publisher sites (ahajournals.org, sciencedirect.com, thelancet.com, jamanetwork.com, link.springer.com) and Europe PMC figure/PDF render URLs returned HTTP 403 / bot challenge pages; nothing was taken from them. Figures were instead fetched from media.springernature.com (Nature Medicine, open access) and cdn.ncbi.nlm.nih.gov (PMC).",
+  "The user's signed-in browser was not used to get past paywalls.",
+  "No ClinicalTrials.gov record (NCT01761188, NCT03448562, NCT02732626, NCT04377594, NCT02898610, NCT05439356) has posted results; registries were used only for enrolment countries.",
+  "SUPPRESS-AF: event counts are not printed (only Kaplan-Meier rates), so events are null.",
+  "SCAR-AF: arm sizes come from the investigators' open-access Europace 2025 conference abstract flow figure (72 vs 76); its KM number-at-risk row was too low-resolution to read reliably, so n_analysed is null.",
+  "LODOCO2 and CONVINCE stroke counts are ISCHAEMIC stroke (any stroke not accessible), summed from subgroup tables of investigator secondary analyses (PMC10587438; PMC13109098). The CONVINCE control denominator is 1574 (one low-risk patient excluded in that analysis) rather than the main ITT 1575.",
+  "Europe PMC search result listings (titles only) included systematic reviews/meta-analyses; these were not opened or used, so they are not recorded as violations.",
+  "Working files (downloads, helper scripts, URL log) were written to the agent scratch directory ~/.mt/scratch/2026-12-02-you-are-working-for-mv2-84042c11, outside ~/mv2-cest-b1/out, as the session working area."
+ ]
+}
