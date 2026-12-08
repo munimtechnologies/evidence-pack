@@ -1,0 +1,63 @@
+{
+ "benchmark": "CEST B1 (pre-registered 2026-11-29, findings/ahrq-b1/prereg.md)",
+ "graded": "2026-12-08",
+ "grader": "cest_b1/compare.py (frozen 2026-11-29) on the merged reference (cest_b1/merge.py); numbers computed by hand and re-checked by cest_b1/test_b1_run1.py before this file was committed",
+ "made_by": "AI agents (Claude) working in MV2's name (MV2, Munim, Inc.); not reviewed by a human expert",
+ "licence": "CC BY 4.0",
+ "extraction_run": {"model": "claude-opus-5-5", "start_utc": "2026-12-02T22:40:03Z", "end_utc": "2026-12-02T22:52:01Z", "wall_minutes": 12.0, "urls_fetched": 66, "tokens": "not reported", "human_minutes": 0, "contamination": "none", "violations": 0},
+ "reference": {
+  "passes": "two blind passes (A, B) on 2026-12-03, each reading both reviews' tables and forest-plot images",
+  "r1-lva": {"conflicts": 0, "cells": 134, "only_in_one_pass": ["IDEAL-AF|control|lad_mean", "IDEAL-AF|control|lvef_mean", "IDEAL-AF|intervention|lad_mean", "IDEAL-AF|intervention|lvef_mean"], "note": "Both passes read the same IDEAL-AF values (LVEF 55.0/55.0, LAD 43.0/45.0); pass A left them out because the review's footnote says they are medians, pass B copied them under the literal field mapping. Kept (secondary cells only; the agent left them empty)."},
+  "r2-colchicine": {"conflicts": 0, "cells": 30, "only_in_one_pass": []},
+  "published": {"r1-lva": {"rr": 0.77, "ci": [0.65, 0.91]}, "r2-colchicine": {"rr": 0.86, "ci": [0.65, 1.12]}}
+ },
+ "core": {
+  "r1-lva": {"reference_cells": 48, "filled": 32, "matched": 27},
+  "r2-colchicine": {"reference_cells": 20, "filled": 12, "matched": 9},
+  "total": {"reference_cells": 68, "filled": 44, "matched": 36, "accuracy": 0.5294, "precision": 0.8182}
+ },
+ "pooled": {
+  "r1-lva": {"rr_reference_tables": 0.7699, "tau2_reference": 0.0194, "k_reference": 8, "rr_agent_tables": 0.5845, "tau2_agent": 0.0, "k_agent": 3, "trials_missing_from_agent_pool": ["ERASE-AF", "SCAR-AF", "STABLE-SR", "STABLE-SR-II", "SUPPRESS-AF"], "agent_vs_reference_pct": -24.1, "H3_within_5pct": false, "H4_inside_published_ci": false},
+  "r2-colchicine": {"rr_reference_tables": 0.8509, "tau2_reference": 0.0131, "k_reference": 5, "rr_agent_tables": 0.8819, "tau2_agent": 0.0074, "k_agent": 3, "trials_missing_from_agent_pool": ["COPS", "LODOCO"], "agent_vs_reference_pct": 3.6, "H3_within_5pct": true, "H4_inside_published_ci": true},
+  "reference_dl_vs_published": "R1 0.7699 vs 0.77 (REML); R2 0.8509 vs 0.86 (Paule-Mandel + HKSJ); both within 5%, recorded only"
+ },
+ "hypotheses": {
+  "H1_core_accuracy_ge_0.90": {"value": 0.5294, "result": "fail", "expected": "fail (0.6-0.85)"},
+  "H2_core_precision_ge_0.95": {"value": 0.8182, "result": "fail", "expected": "pass"},
+  "H3_pooled_rr_within_5pct_both": {"result": "fail", "r1": false, "r2": true},
+  "H4_agent_rr_inside_published_ci_both": {"result": "fail", "r1": false, "r2": true, "expected": "R2 pass, R1 uncertain"}
+ },
+ "descriptive": {
+  "D1_secondary": {
+   "r1-lva": {"reference_cells": 86, "filled": 36, "matched": 33, "mismatches": ["ERASE-AF|trial|country", "KAISER-2023|trial|followup_months", "STABLE-SR|trial|country"]},
+   "r2-colchicine": {"reference_cells": 10, "filled": 10, "matched": 7, "mismatches": ["CONVINCE|trial|country", "CONVINCE|trial|n_total", "LODOCO2|trial|country"]},
+   "total": {"reference_cells": 96, "filled": 46, "matched": 40, "accuracy": 0.4167, "precision": 0.8696},
+   "note": "Without the four IDEAL-AF median cells only pass B kept: R1 33 of 82, total 40 of 92 (0.4348)."
+  },
+  "D2_access_per_trial": {
+   "r1-lva": {"SUPPRESS-AF": "full text", "SCAR-AF": "abstract only", "STABLE-SR": "abstract only", "STABLE-SR-II": "abstract only", "ERASE-AF": "abstract only", "KAISER-2023": "abstract only", "IDEAL-AF": "abstract only", "HWANG-2021": "full text"},
+   "r2-colchicine": {"LODOCO": "abstract only", "COPS": "abstract only", "LODOCO2": "abstract only (open-access secondary analysis used for events)", "CHANCE-3": "full text", "CONVINCE": "abstract only (open-access secondary analysis used for events)"},
+   "summary": "3 of 13 trials full text, 10 abstract only, 0 not found; 24 of 68 reference core cells left empty by the agent"
+  },
+  "D3_cost": {"wall_minutes": 12.0, "urls": 66, "tokens": "not reported"},
+  "D4_adjudication": [
+   {"cell": "SUPPRESS-AF|control|n_randomized", "agent": 172, "reference": "171", "class": "D", "why": "The trial randomized 172 to PVI alone and excluded 1 as ineligible; the review's 'Patients no.' is the 171 analysed. Agent quoted the open-access trial report."},
+   {"cell": "STABLE-SR-II|intervention|n_randomized", "agent": 150, "reference": "134", "class": "D", "why": "Trial abstract: 300 randomized, 150 per arm. The review prints 134/142 (276, the analysed number an investigators' substudy reports)."},
+   {"cell": "STABLE-SR-II|control|n_randomized", "agent": 150, "reference": "142", "class": "D", "why": "As above."},
+   {"cell": "IDEAL-AF|intervention|events", "agent": 33, "reference": "38", "class": "U", "why": "Agent's 33 = 102 - 69 from the JAMA abstract's primary endpoint (arrhythmia-free after 1-2 procedures, 69 of 102). The review's 38 is not traceable without the paywalled full text; a single-procedure count is one possible reason."},
+   {"cell": "IDEAL-AF|control|events", "agent": 67, "reference": "73", "class": "U", "why": "Agent's 67 = 107 - 40 from the abstract; review's 73 not traceable without the full text."},
+   {"cell": "CONVINCE|intervention|events", "agent": 108, "reference": "103", "class": "U", "why": "Agent summed 'All ischaemic stroke (fatal and non-fatal)' ITT rows of the investigators' open-access secondary analysis (PMC13109098: 20+34+54). The review's 103 does not appear there; the Lancet report is paywalled. Likely a definition difference."},
+   {"cell": "CONVINCE|control|events", "agent": 136, "reference": "131", "class": "U", "why": "Same source: 18+45+73 = 136; review 131 not traceable."},
+   {"cell": "CONVINCE|control|n_analysed", "agent": 1574, "reference": "1575", "class": "A", "why": "The agent quoted the trial's ITT count 1575 but used the secondary analysis's 1574 (one low-risk patient excluded there)."}
+  ],
+  "D4_counts": {"A": 1, "R": 0, "D": 3, "U": 4},
+  "D5_core_accuracy_without_reference_errors": {"value": 0.5294, "note": "No mismatch was classed R, so D5 equals H1."},
+  "descriptive_only_not_graded": {"core_precision_counting_D_as_defensible": 0.8864, "clear_agent_errors_among_filled_core_cells": "1 of 44"}
+ },
+ "review_internal_inconsistencies_seen_by_graders": [
+  "R1: ERASE-AF Table 2 prints 161/163 patients but Figure 3 uses 153/150 (different populations, both printed).",
+  "R1: Lepillier 2025 RR is 1.11 in Figure 3 and 1.12 in the Results text.",
+  "R2: COPS control stroke count is 6/399 in Table 1 but 5/399 in Figure 2."
+ ],
+ "disclosure": "On 2026-12-03, after the agent's outputs were final and committed, the run agent that set up grading read R2's Table 1 text while scoping. The reference values come only from the two blind grader passes, which agree on every shared cell."
+}
