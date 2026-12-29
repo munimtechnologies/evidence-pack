@@ -1,0 +1,12 @@
+{
+ "review_id": "r4-tislelizumab",
+ "for_arm": "P only",
+ "source": "The review's own Methods and the footnote of its trial-characteristics table, transcribed 2026-12-29. Quoted phrases are the review's words; the rest is a plain restatement, except text marked (ours), which we added because the review does not say.",
+ "rules": [
+  "Outcome: objective response. The review's primary outcomes are 'ORR and DCR'; extract ORR only. Eligible trials had to report 'the number of patients with an objective response, or the numbers in each RECIST category'. (ours) If a trial gives only RECIST categories, events = complete responses + partial responses (state the arithmetic).",
+  "Arms: for RATIONALE-307, which has three arms, 'only the first and third arms were used': the first tislelizumab-containing arm in the trial's own arm order is the intervention and the chemotherapy-alone arm is the control. Do not add the second tislelizumab arm.",
+  "Primary set: 'randomized, first-line, platinum-doublet trials' with 'documented random allocation and extractable response data'.",
+  "Reports: the review cites both the 2021 primary report and the 2024 final-analysis report for RATIONALE-304 and RATIONALE-307. Say in the source note which report each response count comes from.",
+  "(ours) Denominator (n_analysed): the number of patients whose response was assessed in the arm, as the report prints it. If the report prints only the number randomized as the response denominator, use it and say so."
+ ]
+}

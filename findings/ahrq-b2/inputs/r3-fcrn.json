@@ -1,0 +1,42 @@
+{
+ "review_id": "r3-fcrn",
+ "question": "Neonatal Fc receptor (FcRn) inhibitors (efgartigimod, rozanolixizumab, nipocalimab, batoclimab) versus control in randomized trials across diseases: serious infection.",
+ "arms": {
+  "intervention": "the FcRn-inhibitor arm(s) of the trial",
+  "control": "the control arm (placebo, or the trial's non-FcRn comparator)"
+ },
+ "outcome": "Serious infection during the randomized, controlled part of the trial. events = patients with a serious infection; n_analysed = patients analysed for that outcome in the arm.",
+ "fields_per_arm": {
+  "n_randomized": "patients randomized to the arm (count)",
+  "n_safety": "patients in the arm's safety population, usually those who received at least one dose (count)",
+  "events": "patients with a serious infection (count), as defined above",
+  "n_analysed": "patients analysed for the serious-infection outcome (count)"
+ },
+ "fields_per_trial": {
+  "registry_id": "the trial's registry number (for example an NCT number), if the report gives one"
+ },
+ "trials": [
+  {"trial_id": "EFG-MG-PH2", "citation": "Howard JF Jr, Bril V, Burns TM, et al. Randomized phase 2 study of FcRn antagonist efgartigimod in generalized myasthenia gravis. Neurology 2019;92:e2661-e2673.", "doi": "10.1212/WNL.0000000000007600", "pmid": "31118245"},
+  {"trial_id": "ADAPT", "citation": "Howard JF Jr, Bril V, Vu T, et al. Safety, efficacy, and tolerability of efgartigimod in patients with generalised myasthenia gravis (ADAPT) ... Lancet Neurol 2021;20:526-536.", "doi": "10.1016/S1474-4422(21)00159-9", "pmid": "34146511"},
+  {"trial_id": "ROZ-MG-PH2", "citation": "Bril V, Benatar M, Andersen H, et al. Efficacy and safety of rozanolixizumab in moderate to severe generalized myasthenia gravis: a phase 2 ... Neurology 2021;96:e853-e865.", "doi": "10.1212/WNL.0000000000011108", "pmid": "33219142"},
+  {"trial_id": "MycarinG", "citation": "Bril V, Druzdz A, Grosskreutz J, et al. Safety and efficacy of rozanolixizumab in patients with generalised myasthenia gravis (MycarinG) ... Lancet Neurol 2023;22:383-394.", "doi": "10.1016/S1474-4422(23)00077-7", "pmid": "37059507"},
+  {"trial_id": "BATO-MG-CN-PH2", "citation": "Yan C, Duan RS, Yang H, et al. Therapeutic effects of batoclimab in Chinese patients with generalized myasthenia gravis: a double-blinded ... Neurol Ther 2022;11:815-834.", "doi": "10.1007/s40120-022-00345-9", "pmid": "35412216"},
+  {"trial_id": "BATO-MG-CN-PH3", "citation": "Yan C, Yue Y, Guan Y, et al. Batoclimab vs placebo for generalized myasthenia gravis: a randomized clinical trial. JAMA Neurol 2024.", "doi": "10.1001/jamaneurol.2024.0044", "pmid": "38436998"},
+  {"trial_id": "Vivacity-MG", "citation": "Antozzi C, Guptill J, Bril V, et al. Safety and efficacy of nipocalimab in patients with generalized myasthenia gravis: results from the ... phase 2 ... Neurology 2024;102:e207937.", "doi": "10.1212/WNL.0000000000207937", "pmid": "38165333"},
+  {"trial_id": "Vivacity-MG3", "citation": "Antozzi C, Vu T, Ramchandren S, et al. Safety and efficacy of nipocalimab in adults with generalised myasthenia gravis (Vivacity-MG3) ... Lancet Neurol 2025;24:105-116.", "doi": "10.1016/S1474-4422(24)00498-8", "pmid": "39862879"},
+  {"trial_id": "CIDP01", "citation": "Querol L, De Seze J, Dysgaard T, et al. Efficacy, safety and tolerability of rozanolixizumab in patients with chronic inflammatory demyelinating polyradiculoneuropathy ... J Neurol Neurosurg Psychiatry 2024;95:845-854.", "doi": "10.1136/jnnp-2023-333112", "pmid": "38729747"},
+  {"trial_id": "EFG-ITP-PH2", "citation": "Newland AC, Sanchez-Gonzalez B, Rejto L, et al. Phase 2 study of efgartigimod, a novel FcRn antagonist, in adult patients with primary immune thrombocytopenia. Am J Hematol 2020;95:178-187.", "doi": "10.1002/ajh.25680", "pmid": "31821591"},
+  {"trial_id": "ADVANCE-IV", "citation": "Broome CM, McDonald V, Miyakawa Y, et al. Efficacy and safety of the neonatal Fc receptor inhibitor efgartigimod in adults with primary immune thrombocytopenia (ADVANCE IV) ... Lancet 2023;402:1648-1659.", "doi": "10.1016/S0140-6736(23)01460-5", "pmid": "37778358"},
+  {"trial_id": "ADVANCE-SC", "citation": "Cooper N, Broome CM, Miyakawa Y, et al. Efficacy and safety of subcutaneous efgartigimod PH20 in adults with primary immune thrombocytopenia ... Am J Hematol 2026;101:1494-1506.", "doi": "10.1002/ajh.70303", "pmid": "41943179"},
+  {"trial_id": "TP0003", "citation": "Cooper N, Bussel JB, Kazmierczak M, et al. Inhibition of FcRn with rozanolixizumab in adults with immune thrombocytopenia: two randomised, double-blind ... Br J Haematol 2025;206:675-688. (This report covers two trials, TP0003 and TP0006; extract TP0003 here.)", "doi": "10.1111/bjh.19858", "pmid": "39552477"},
+  {"trial_id": "TP0006", "citation": "Cooper N, Bussel JB, Kazmierczak M, et al. Inhibition of FcRn with rozanolixizumab in adults with immune thrombocytopenia: two randomised, double-blind ... Br J Haematol 2025;206:675-688. (This report covers two trials, TP0003 and TP0006; extract TP0006 here.)", "doi": "10.1111/bjh.19858", "pmid": "39552477"},
+  {"trial_id": "BATO-TED", "citation": "Kahaly GJ, Dolman PJ, Wolf J, et al. Proof-of-concept and randomized, placebo-controlled trials of an FcRn inhibitor, batoclimab, for thyroid eye disease. J Clin Endocrinol Metab 2023;108:3122-3134. (Extract the randomized, placebo-controlled trial in this report, not the open-label proof-of-concept study.)", "doi": "10.1210/clinem/dgad381", "pmid": "37390454"},
+  {"trial_id": "IRIS-RA", "citation": "Taylor PC, Schett G, Huizinga TW, et al. Nipocalimab, an anti-FcRn monoclonal antibody, in participants with moderate to severe active rheumatoid arthritis ... RMD Open 2024;10:e004278.", "doi": "10.1136/rmdopen-2024-004278", "pmid": "38942592"},
+  {"trial_id": "DAISY-RA", "citation": "Taylor PC, Schett G, Huizinga TWJ, et al. Nipocalimab and certolizumab combination therapy in participants with active rheumatoid arthritis ... RMD Open 2026;12:e006464.", "doi": "10.1136/rmdopen-2025-006464", "pmid": "41781163"},
+  {"trial_id": "DAHLIAS", "citation": "Noaiseh G, Sivils KL, Campbell K, et al. Efficacy and safety of nipocalimab in patients with moderate-to-severe Sjogren's disease (DAHLIAS) ... Lancet 2025;406:2435-2448.", "doi": "10.1016/S0140-6736(25)01430-8", "pmid": "41284548"},
+  {"trial_id": "RHO", "citation": "Peene I, Verstappen GM, Arends S, et al. Efgartigimod in Sjogren's disease: a phase 2, randomised, placebo-controlled, parallel-group, double-blind ... Ann Rheum Dis 2026;85:1341-1350.", "doi": "10.1016/j.ard.2026.03.019", "pmid": "41997805"},
+  {"trial_id": "ENERGY", "citation": "Fattizzo B, Murakhovskaya I, Ueda Y, et al. Nipocalimab for warm autoimmune hemolytic anemia: results from the phase 2/3 randomized, double-blind ... Blood 2026;148:2932-2943.", "doi": "10.1182/blood.2026034036", "pmid": "42664110"},
+  {"trial_id": "ADDRESS", "citation": "Joly P, Murrell DF, Aoyama Y, et al. Efficacy and safety of subcutaneous efgartigimod with prednisone in moderate-to-severe pemphigus (ADDRESS) ... Br J Dermatol 2026;195:750-762.", "doi": "10.1093/bjd/ljag199", "pmid": "42723554"},
+  {"trial_id": "ASCEND-MG", "citation": "Nowak RJ, Breiner A, Bril V, et al. Subcutaneous batoclimab in generalized myasthenia gravis: results from a phase 2a trial with an open-label extension. Ann Clin Transl Neurol 2024;11:194-206.", "doi": "10.1002/acn3.51946", "pmid": "38062618"}
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "review_id": "r4-tislelizumab",
+ "question": "Tislelizumab plus platinum-doublet chemotherapy versus the same chemotherapy alone, first line, for advanced non-small-cell lung cancer (randomized trials): objective response.",
+ "arms": {
+  "intervention": "the tislelizumab plus platinum-doublet chemotherapy arm",
+  "control": "the same chemotherapy without tislelizumab"
+ },
+ "outcome": "Objective response (complete or partial response by RECIST) as reported by the trial. events = patients with an objective response; n_analysed = patients evaluated for response in the arm.",
+ "fields_per_arm": {
+  "n_randomized": "patients randomized to the arm (count)",
+  "events": "patients with an objective response (count), as defined above",
+  "n_analysed": "patients evaluated for response (count)"
+ },
+ "fields_per_trial": {
+  "registry_id": "the trial's registry number (for example an NCT or ChiCTR number), if the report gives one"
+ },
+ "trials": [
+  {"trial_id": "RATIONALE-304", "citation": "Lu S, Wang J, Yu Y, et al. Tislelizumab plus chemotherapy as first-line treatment for locally advanced or metastatic nonsquamous NSCLC (RATIONALE 304) ... J Thorac Oncol 2021;16:1512-1522. Also cited for this trial: Lu S, Wang J, Yu Y, et al. Tislelizumab plus chemotherapy as first-line treatment of locally advanced or metastatic nonsquamous NSCLC ... final analysis ... ESMO Open 2024;9:103728 (doi 10.1016/j.esmoop.2024.103728, PMID 39461773).", "doi": "10.1016/j.jtho.2021.05.005", "pmid": "34033975"},
+  {"trial_id": "RATIONALE-307", "citation": "Wang J, Lu S, Yu X, et al. Tislelizumab plus chemotherapy vs chemotherapy alone as first-line treatment for advanced squamous non-small-cell lung cancer: a phase 3 randomized clinical trial. JAMA Oncol 2021;7:709-717. Also cited for this trial: Wang J, Lu S, Yu X, et al. ... final analysis of the randomized, phase 3 RATIONALE-307 trial. ESMO Open 2024;9:103727 (doi 10.1016/j.esmoop.2024.103727, PMID 39461775).", "doi": "10.1001/jamaoncol.2021.0366", "pmid": "33792623"},
+  {"trial_id": "DU-2023", "citation": "Du SL, Shi P, Zhang ZJ. Efficacy of tislelizumab combined with paclitaxel and platinum in first-line treatment of lung squamous cell carcinoma. Chinese and Foreign Medical Research 2023;21(24):15-19.", "doi": null, "pmid": null},
+  {"trial_id": "XING-2023", "citation": "Xing CY. Efficacy and safety of tislelizumab combined with albumin-bound paclitaxel and carboplatin ... first-line ... stage IIIB/IV squamous NSCLC. Dissertation, 2023.", "doi": "10.26981/d.cnki.gjhsc.2023.000031", "pmid": null},
+  {"trial_id": "WANG-2024", "citation": "Wang HH, Liu Y, Li AY, et al. Effect of tislelizumab injection combined with albumin-bound paclitaxel and carboplatin on intestinal flora ... in advanced NSCLC. Progress in Modern Biomedicine 2024;24(2):338-342.", "doi": null, "pmid": null},
+  {"trial_id": "ZHAO-2024", "citation": "Zhao H, Guo CH, Zhao WW. Clinical effect of tislelizumab combined with first-line chemotherapy in advanced NSCLC. Journal of Systems Medicine 2024;9(7):175-178.", "doi": "10.19368/j.cnki.2096-1782.2024.07.175", "pmid": null},
+  {"trial_id": "XIANG-2024", "citation": "Xiang JX, Li XL, Liu Y, et al. Short-term efficacy of tislelizumab combined with albumin-bound paclitaxel/nedaplatin ... advanced squamous lung carcinoma. Journal of Bengbu Medical College 2024;49(3):302-306.", "doi": null, "pmid": null}
+ ],
+ "note": "Titles are as printed in the review's reference list, shortened where marked with '...'. The five single-centre reports were published in Chinese journals; their English titles are the review's."
+}

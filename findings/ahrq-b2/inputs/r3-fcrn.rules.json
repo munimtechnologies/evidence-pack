@@ -1,0 +1,14 @@
+{
+ "review_id": "r3-fcrn",
+ "for_arm": "P only",
+ "source": "The review's own Methods (sections on outcomes, data extraction and synthesis) and Table 1 heading, transcribed 2026-12-29. Quoted phrases are the review's words; the rest is a plain restatement, except text marked (ours), which we added because the review does not say.",
+ "rules": [
+  "Outcome: 'trial-reported serious infection'. Count only 'explicitly identified serious infections or infectious SAEs, not inferred from general or severe infections'. A serious adverse event (SAE) is an event the report itself calls serious; an adverse event only labelled 'severe' is not an SAE.",
+  "Unit: participants with at least one serious infection, not the number of events.",
+  "Missing is not zero: if a trial does not report serious infections at all, set events to null and say so. (ours) Write 0 only when the source states that no participant had one.",
+  "Denominator (n_analysed): the 'safety-analysis populations reported by the original trials, usually participants who received at least one dose'. Not intention-to-treat.",
+  "Multi-arm trials: combine all FcRn-inhibitor arms into one intervention arm (add their counts); count the shared control arm once.",
+  "Time window: the randomized, controlled period only. Events from open-label extensions are excluded.",
+  "(ours) n_randomized is the number randomized to the arm(s); n_safety is the safety population; they can differ."
+ ]
+}
